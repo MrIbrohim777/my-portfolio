@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme {
+  /* High-end Dark Engineering Palette */
+  --color-background: #050505;
+  --color-surface: #0a0a0a;
+  --color-electric-blue: #3b82f6;
+  
+  /* Modern Typography */
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui;
+}
+
+:root {
+  --background: #050505;
+  --foreground: #ededed;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-gray-200 antialiased;
+  }
+  
+  /* Smooth scrolling for the whole page */
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+/* Custom Scrollbar for the Engineering aesthetic */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #050505;
+}
+::-webkit-scrollbar-thumb {
+  background: #222;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #333;
+}
